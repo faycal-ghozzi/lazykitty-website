@@ -1,1 +1,4 @@
-lazykitty>=0.1.0
+# lazykitty>=0.1.0
+starlette
+uvicorn[standard]
+websockets
